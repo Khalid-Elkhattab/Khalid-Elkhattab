@@ -1,16 +1,34 @@
-## Hi there 👋
+# 👋 Salut, je suis Khalid El Khattab
 
-<!--
-**Khalid-Elkhattab/Khalid-Elkhattab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Développeur Full Stack passionné, titulaire d'une Licence Professionnelle en Conception des Systèmes d'Information, avec plus de 10 ans d'expérience dans le développement web, la digitalisation des processus métiers et la conception d'applications.
 
-Here are some ideas to get you started:
+Je développe des solutions modernes avec **Laravel, React, Java, ASP.NET et PHP**, en appliquant les bonnes pratiques de développement, les méthodologies Agile et les principes de conception logicielle.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Technologies
+
+* **Backend :** Laravel, PHP, Java, ASP.NET (C#)
+* **Frontend :** React.js, JavaScript, HTML5, CSS3, Tailwind CSS, Bootstrap
+* **Bases de données :** MySQL, PostgreSQL, SQL Server, MongoDB
+* **Outils :** Git, GitHub, Docker, Jira
+* **Méthodologies :** UML, Merise, Scrum, Kanban
+
+## 🚀 Ce qui m'intéresse
+
+* Développement Backend
+* Applications Web Full Stack
+* APIs REST
+* Intelligence Artificielle appliquée au développement
+* Automatisation des processus métiers
+* Architecture logicielle
+
+## 🌱 Actuellement
+
+Je poursuis une formation en **AI Augmented Backend Developer** chez Simplon Maghreb × JobInTech, où je développe des applications Laravel intégrant des fonctionnalités d'IA et des agents intelligents.
+
+## 📫 Me contacter
+
+* 📧 [khalid.elkhattab@gmail.com](mailto:khalid.elkhattab@gmail.com)
+* 📍 Agadir, Maroc
+* 💼 Ouvert aux opportunités en Développement Full Stack, Backend Laravel et Génie Logiciel.
+
+*"Le meilleur code est celui qui résout un problème réel de manière simple, fiable et maintenable."*
