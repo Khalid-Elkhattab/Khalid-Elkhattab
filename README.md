@@ -94,7 +94,7 @@ Smart CV parsing and candidate evaluation system.
 ## 🌍 Connect with Me
 
 - 📧 khalid.elkhattab@gmail.com
-- 💼 LinkedIn : https://linkedin.com/in/TON_LINKEDIN
+- 💼 LinkedIn : https://www.linkedin.com/in/khalid-el-khattab-081435189/
 - 📍 Agadir, Morocco
 
 ---
